@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Age Calculator</title>
+    <link rel="stylesheet" href="age-calc.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="calculator-card">
+        <div class="header">
+            <h1>Age <span>Calculator</span></h1>
+            <p>Discover your precise Age</p>
+        </div>
+
+        <div class="input-group">
+            <label for="dob">Enter your Date Of Birth</label>
+            <div class="input-wrapper">
+                <input type="date" id="dob" max="">
+            </div>
+        </div>
+
+        <div class="error-msg" id="errorMsg">Please select a valid past date.</div>
+
+        <button class="btn-calc" onclick="calculateAge()">Calculate Age</button>
+
+        <div class="result-grid">
+            <div class="result-box highlight">
+                <span class="result-number" id="years">00</span>
+                <span class="result-label">Years</span>
+            </div>
+            <div class="result-box">
+                <span class="result-number" id="months">00</span>
+                <span class="result-label">Months</span>
+            </div>
+            <div class="result-box">
+                <span class="result-number" id="days">00</span>
+                <span class="result-label">Days</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="age-calc.js"></script>
+</body>
+</html>
